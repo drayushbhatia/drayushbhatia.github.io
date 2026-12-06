@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="415 -2 250 392" width="500" height="784" fill-rule="evenodd">
+   <path fill="#877145" d="M456 57c-14,3 -22,12 -22,28l0 208c0,23 11,32 33,32l135 0c46,0 37,-27 37,-85l0 -155c0,-18 -8,-22 -22,-28 -3,-19 4,-19 -19,-19l-129 0c-16,0 -13,3 -13,19z"/>
+   <path fill="#F3F3F4" d="M528 84c-32,5 -49,33 -46,64 3,27 30,50 63,45 27,-4 51,-30 46,-63 -4,-27 -30,-51 -63,-46z"/>
+   <path fill="#877145" d="M527 90c-27,5 -44,29 -39,59 4,23 28,44 58,39 42,-9 55,-63 20,-89 -9,-8 -24,-12 -39,-9z"/>
+   <path fill="#F3F3F4" d="M531 94c-30,5 -42,32 -39,52 7,38 54,52 81,20 8,-10 10,-20 8,-35 -1,-11 -9,-22 -17,-28 -9,-7 -19,-11 -33,-9z"/>
+   <path fill="#A9AE37" d="M447 34c11,0 10,-3 20,-3l136 0c12,0 11,3 23,2 1,-27 3,-33 -13,-33l-156 0c-13,0 -12,11 -10,34z"/>
+<line x1="512" y1="170" x2="537" y2="139" stroke="#877145" stroke-width="14" stroke-linecap="round"/><circle cx="543" cy="131" r="8.5" fill="#A9AE37"/><path d="M550 122 Q561 117 553 110 Q546 104 556 100" stroke="#877145" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+   <circle fill="#FFFFFF" cx="454" cy="248" r="14"/>
+   <circle fill="#FFFFFF" cx="485" cy="254" r="14"/>
+   <circle fill="#FFFFFF" cx="513" cy="269" r="14"/>
+   <circle fill="#FFFFFF" cx="538" cy="288" r="14"/>
+   <circle fill="#FFFFFF" cx="559" cy="315" r="14"/>
+   <circle fill="#FFFFFF" cx="568" cy="270" r="14"/>
+   <circle fill="#FFFFFF" cx="595" cy="255" r="14"/>
+   <circle fill="#FFFFFF" cx="624" cy="245" r="14"/>
+   <circle fill="#FFFFFF" cx="540" cy="261" r="12"/>
+   <path fill="#A9AE37" d="M568 386c8,-36 -23,-81 -42,-97 -24,-20 -64,-34 -106,-35 -6,83 61,149 148,132z"/>
+   <path fill="#A9AE37" d="M548 291c18,36 24,21 35,89 41,-12 83,-68 75,-129 -47,1 -86,17 -110,40z"/>
+  </svg>
